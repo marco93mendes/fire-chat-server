@@ -1,0 +1,23 @@
+# Gradle
+.gradle/
+build/
+
+# IDE - IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Android Studio (if applicable)
+capture/
+local.properties
+
+# Secrets
+service_account_key.json
+src/main/resources/service_account_key.json
+src/test/resources/service_account_key.json
+
+# OS files
+.DS_Store
+Thumbs.db
